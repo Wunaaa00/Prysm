@@ -1,0 +1,66 @@
+name: Bug report
+description: Something in Prysm isn't working as it should
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this! The more detail you can give, the quicker it can be fixed.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Tell us what went wrong, and what you expected to happen instead.
+      placeholder: When I right-click a folder in Prysm Files, the menu takes a few seconds to appear…
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen?
+      description: The steps that lead to the problem, if you know them.
+      placeholder: |
+        1. Open Prysm Files with Win+E
+        2. Go to Downloads
+        3. Right-click any folder
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of Prysm?
+      options:
+        - The bar
+        - Prysm Start
+        - Prysm Files
+        - Tray icons
+        - Installer / uninstall
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Prysm version
+      description: Shown in Settings › Apps › Installed apps, next to Prysm.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Press Win+R, type winver and press Enter.
+      placeholder: "Windows 11 25H2 (build 26200)"
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log (optional)
+      description: The last few lines of %LOCALAPPDATA%\Prysm\prysm.log often show what went wrong. Check them for anything personal before pasting.
+      render: text
+  - type: textarea
+    id: screens
+    attributes:
+      label: Screenshots (optional)
+      description: Drag images in here if they help show the problem.

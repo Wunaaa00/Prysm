@@ -1,0 +1,32 @@
+name: Idea or feature request
+description: Suggest something that would make Prysm better
+title: "[Idea]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are very welcome. Please check the existing issues first in case someone has already suggested it, and add a 👍 there if so.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like Prysm to do?
+      placeholder: I'd love the bar to show my calendar's next event next to the clock…
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+      description: What are you trying to do, and how do you manage it today?
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of Prysm?
+      options:
+        - The bar
+        - Prysm Start
+        - Prysm Files
+        - Tray icons
+        - Settings
+        - Something new
