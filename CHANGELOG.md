@@ -2,6 +2,12 @@
 
 All notable changes to Prysm are listed here. Downloads for every version are on the [Releases](https://github.com/Wunaaa00/Prysm/releases) page.
 
+## 1.0.1 — 2 December 2026
+
+### Fixed
+- Maximised apps could slide underneath the bar, hiding their bottom edge. Windows sometimes drops the screen space the bar reserves, for example after a game changes the display mode. Prysm now notices within a few seconds, takes the space back, and maximised windows fit above the bar again.
+- The bar keeps its screen space on every monitor after Explorer restarts.
+
 ## 1.0.0 — 26 November 2026
 
 The first public release.

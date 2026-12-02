@@ -42,7 +42,7 @@ body:
     attributes:
       label: Prysm version
       description: Shown in Settings › Apps › Installed apps, next to Prysm.
-      placeholder: "1.0.0"
+      placeholder: "1.0.1"
     validations:
       required: true
   - type: input

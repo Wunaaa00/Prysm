@@ -13,7 +13,7 @@ Security fixes go into the latest release. Please keep Prysm up to date by insta
 Only download Prysm from this repository's Releases page. Each release lists the SHA-256 checksum of every file in `SHA256SUMS.txt`. To check a download, run this in PowerShell and compare the result:
 
 ```powershell
-Get-FileHash .\PrysmSetup-1.0.0.exe -Algorithm SHA256
+Get-FileHash .\PrysmSetup-1.0.1.exe -Algorithm SHA256
 ```
 
 ## What Prysm can access
