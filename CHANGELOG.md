@@ -2,6 +2,16 @@
 
 All notable changes to Prysm are listed here. Downloads for every version are on the [Releases](https://github.com/Wunaaa00/Prysm/releases) page.
 
+## 1.0.2 — 14 December 2026
+
+### New
+- **Prysm now updates itself.** When a new version is released, **Update to Prysm x.y.z** appears in Start and in Prysm settings › Updates. One click downloads it, checks it against the release's SHA-256 checksum and restarts Prysm on the new version, keeping your pins and settings. You can turn off automatic checks, or check by hand any time.
+
+### Fixed
+- Right-clicking a file or folder could freeze Prysm and then crash it. Some right-click add-ons from other apps change program code in ways that a Windows security feature Prysm had switched on treats as an attack, so Windows closed Prysm. Prysm now hosts these add-ons the same way Explorer does.
+- Prysm now respects the list of right-click add-ons blocked in Windows. Before, a blocked add-on could still load into Prysm Files and make every folder right-click take over ten seconds.
+- Fixed a rare crash when an app closed while you were dragging its icon along the bar.
+
 ## 1.0.1 — 2 December 2026
 
 ### Fixed

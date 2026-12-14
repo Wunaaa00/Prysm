@@ -109,6 +109,10 @@ Prefer not to install anything? Each release also has a **portable zip**. Unzip 
 
 **Requirements:** Windows 11 (64-bit, version 22H2 or newer recommended) and about 190 MB of space. Everything Prysm needs is included, so there's nothing else to install.
 
+### Updating
+
+Prysm updates itself. When a new version comes out, **Update to Prysm x.y.z** appears in Start and in **Prysm settings › Updates**. Click it and Prysm downloads the new version, checks it against the release's published SHA-256 checksum, and restarts on the new version a few seconds later, keeping your pins and settings. Nothing installs until you click. The portable zip can't replace itself, so there the button opens the release page instead.
+
 ## Shortcuts
 
 | Keys | What happens |
@@ -132,10 +136,16 @@ Right-click an empty part of the bar and choose **Prysm settings** to:
 - set your weather location and choose °C or °F
 - choose whether Prysm replaces the taskbar, the Windows key and Win+E
 - start Prysm when you sign in
+- check for updates, or turn off automatic update checks
 
 ## Your privacy
 
-Prysm has no account, no ads and no tracking. It doesn't send anything about you or your PC anywhere. The only thing that ever leaves your computer is the name of the town you type in for the weather, which goes to [Open-Meteo](https://open-meteo.com), a free weather service. Leave the weather off and Prysm never connects to the internet at all. Your settings are a small file in `%LOCALAPPDATA%\Prysm`.
+Prysm has no account, no ads and no tracking. It doesn't send anything about you or your PC anywhere. It connects to the internet for just two things:
+
+- **Weather:** the name of the town you type in goes to [Open-Meteo](https://open-meteo.com), a free weather service.
+- **Updates:** twice a day it asks GitHub's public releases page whether there's a newer Prysm. Nothing about you is included.
+
+Leave the weather off and turn off update checks, and Prysm never connects to the internet at all. Your settings are a small file in `%LOCALAPPDATA%\Prysm`.
 
 ## Uninstall
 
